@@ -16,7 +16,17 @@ uv run python scripts/mapa.py
 quarto render nota.qmd --to docx
 ```
 
-El último paso genera `nota.docx` con el texto y los cinco gráficos. Con `quarto render nota.qmd --to html` se obtiene la versión web (`nota.html`).
+El último paso genera `nota.docx` con el texto y los cinco gráficos.
+
+Para la versión web y el PDF (tamaño carta, necesita Google Chrome instalado):
+
+```
+quarto render nota.qmd --to html
+uv sync --group pdf
+uv run python scripts/pdf_nota.py
+```
+
+`nota.pdf` también está en el repositorio, ya generado, para leerlo sin correr nada.
 
 Los scripts escriben en `figuras/`:
 
@@ -31,6 +41,7 @@ Dos corridas dan archivos idénticos.
 - `nota.qmd`: texto de la nota. `nota.css`: estilo de la versión web. `solo_impresion.lua`: deja en el Word solo la versión de impresión de cada gráfico.
 - `scripts/comun.py`: lectura de los datos, agregación regional y estilo de los gráficos.
 - `scripts/graficos.py`: gráficos de barras y de puntos.
+- `scripts/pdf_nota.py`: imprime `nota.html` a `nota.pdf` como lo hace Chrome con "Guardar como PDF".
 - `scripts/mapa.py`: mapa por hexágonos de los jóvenes de 15 a 19 años sin una escuela pública de educación media a 30 minutos a pie.
 - `resultados/`: indicadores ya calculados, que leen los scripts.
   - `indicadores_pais.csv`: acceso por país, nivel, modo, sector, zona, quintil y tramo de tiempo.
@@ -47,6 +58,6 @@ Los archivos de `resultados/` son extractos de la plataforma de accesibilidad es
 ## Licencias
 
 - Código (`scripts/`, `solo_impresion.lua`): MIT, ver `LICENSE`.
-- Texto de la nota y gráficos: CC BY 4.0, ver `LICENSE-contenido`.
+- Texto de la nota, gráficos y `nota.pdf`: CC BY 4.0, ver `LICENSE-contenido`.
 - Montserrat: SIL Open Font License, ver `fuentes/OFL.txt`.
 - Natural Earth: dominio público.

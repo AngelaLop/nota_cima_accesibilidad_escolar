@@ -9,6 +9,10 @@ dependencies = [
 ]
 
 [dependency-groups]
+# Para imprimir nota.html a PDF con Chrome (scripts/pdf_nota.py).
+pdf = [
+    "playwright>=1.64.1",
+]
 # Solo para regenerar los insumos del mapa desde la plataforma (scripts/mapa.py --preparar).
 plataforma = [
     "duckdb>=2.0.0",
