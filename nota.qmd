@@ -1,0 +1,138 @@
+---
+title: "¿Qué tan lejos queda la escuela?"
+subtitle: "Acceso a pie y en vehículo a la escuela pública en 22 países de América Latina y el Caribe"
+lang: es
+format:
+  html:
+    embed-resources: true
+    toc: false
+    fig-responsive: true
+    css: nota.css
+  docx:
+    filters: [solo_impresion.lua]
+    fig-width: 6.5
+---
+
+<!--
+Convención de cifras: cada número que sale de la plataforma va seguido de una
+marca <!-\-c:ID-\-> (o <!-\-c10:ID-\-> para "X de cada diez"). El ID está en
+resultados/cifras.csv con su archivo fuente; tests/test_cifras.py comprueba
+que el número escrito coincide (los dos, en el repositorio de trabajo, que no es público). Regenerar: scripts/extraer.py, cifras.py, graficos.py.
+-->
+
+::: {.creditos}
+CIMA América Latina y el Caribe · Nota CIMA #[número] · [mes] 2026 \
+Autores: [por completar]
+:::
+
+::: {.entrada}
+En la región, casi nueve de cada diez<!--c10:s0_primaria_pie30--> niñas y niños de 5 a 9 años viven a 30 minutos o menos a pie de una escuela primaria pública. En educación media la proporción baja a siete de cada diez<!--c10:s0_secalta_pie30-->: 14,2<!--c:s0_secalta_sin30_millones--> millones de jóvenes de 15 a 19 años no tienen una escuela pública de ese nivel a media hora de caminata. Las brechas se dan tanto entre países como dentro de cada uno. Entre países, el acceso a pie a una escuela de educación media va de 25%<!--c:s1_sec_min--> en Honduras a 87%<!--c:s1_sec_max--> en Uruguay. Dentro de cada país, la brecha entre las zonas urbanas y el resto del territorio va de 16<!--c:s3_brecha_nourb_min--> puntos porcentuales en Barbados a 72<!--c:s3_brecha_nourb_max--> en Chile, siempre a favor de las zonas urbanas. Medir las brechas de accesibilidad sirve para orientar la oferta educativa en una región donde cuatro de cada cinco<!--c5:s0_publica_total--> estudiantes van a una escuela pública.
+:::
+
+::: {.grafico}
+**PORCENTAJE DE LA POBLACIÓN EN EDAD ESCOLAR SEGÚN TIEMPO A PIE A LA ESCUELA PÚBLICA MÁS CERCANA, POR NIVEL**
+
+![](figuras/s0_entrada.png){.movil fig-alt="Barras apiladas por nivel con tres tramos de tiempo a pie. A 30 minutos o menos: primaria 88%, secundaria básica 80%, educación media 70%. A más de 60 minutos: 6%, 10% y 18%."}
+![](figuras/impresion/s0_entrada.png){.impresion fig-alt="Barras apiladas por nivel con tres tramos de tiempo a pie. A 30 minutos o menos: primaria 88%, secundaria básica 80%, educación media 70%. A más de 60 minutos: 6%, 10% y 18%."}
+
+**Fuente:** Elaboración propia con base en CIMA (BID, 2026). \
+**Nota:** promedio de 22 países ponderado por la población de cada grupo de edad. Primaria: 5 a 9 años; secundaria básica: 10 a 14; educación media: 15 a 19.
+:::
+
+## Casi nueve de cada diez<!--c10:s0_primaria_pie30--> niños tienen una primaria pública a 30 minutos a pie; en educación media, siete de cada diez<!--c10:s0_secalta_pie30--> jóvenes
+
+- Cuando la distancia es lo que deja a niños y jóvenes fuera de la escuela, tener una escuela a 30 minutos a pie o menos cierra en promedio la mitad de esa brecha de exclusión (UNICEF, 2015).
+- En primaria el acceso es alto en casi toda la región: 19<!--c:s1_paises_prim_80--> de los 22 países superan el 80% a 30 minutos a pie, y solo Bahamas (58%<!--c:s1_prim_min-->), Belice y Jamaica quedan por debajo.
+- En educación media las diferencias entre países son mucho mayores: en Belice, Guatemala\*, Honduras, Jamaica, Panamá y Surinam, todos de Centroamérica y el Caribe, menos de la mitad de los jóvenes tiene una escuela a media hora de caminata.
+- En los seis países centroamericanos del estudio, 35%<!--c:s1_centroam_pie30--> de los jóvenes tiene una escuela de educación media a 30 minutos a pie; en México, 63%<!--c:s1_mex_pie30-->, y en ocho países de América del Sur (sin Brasil, Guyana ni Surinam), 81%<!--c:s1_sudam_pie30-->.
+- El promedio nacional esconde diferencias dentro de cada país. Colombia tiene 83%<!--c:s1_col_pie30--> de acceso, pero en 333<!--c:s1_col_mun_bajo50--> de los 1.100<!--c:s1_col_mun_calculo--> municipios con datos menos de la mitad de los jóvenes llega a pie a una escuela de educación media. En el mapa resalta el extremo norte del país, en La Guajira, con 58%<!--c:s1_col_guajira_pie30-->. Hay bolsones parecidos en el sur andino de Bolivia, el norte de Paraguay y el norte de Argentina.
+
+::: {.grafico}
+**PORCENTAJE DE LA POBLACIÓN EN EDAD ESCOLAR SEGÚN TIEMPO A PIE A LA ESCUELA PÚBLICA MÁS CERCANA, POR PAÍS Y NIVEL**
+
+![](figuras/s1_niveles.png){.movil fig-alt="Dos paneles lado a lado, primaria y educación media, con los países en el mismo orden. Barras apiladas por tramo de tiempo a pie; a la derecha de cada barra, el porcentaje a 30 minutos o menos. En educación media va de 87% en Uruguay a 25% en Honduras."}
+![](figuras/impresion/s1_niveles.png){.impresion fig-alt="Dos paneles lado a lado, primaria y educación media, con los países en el mismo orden. Barras apiladas por tramo de tiempo a pie; a la derecha de cada barra, el porcentaje a 30 minutos o menos. En educación media va de 87% en Uruguay a 25% en Honduras."}
+
+**Fuente:** Elaboración propia con base en CIMA (BID, 2026); matrícula por sector de la UIS. \
+**Nota:** países ordenados de mayor a menor acceso en educación media. Región: promedio de los 22 países ponderado por población. \* Guatemala: 76%<!--c:s0_privada_gtm--> de la matrícula de educación media es privada y debido a la calidad de las coordenadas ninguna escuela pública de educación media de la capital entró al cálculo.
+:::
+
+::: {.grafico}
+**PORCENTAJE DE JÓVENES DE 15 A 19 AÑOS SIN UNA ESCUELA PÚBLICA DE EDUCACIÓN MEDIA A 30 MINUTOS O MENOS A PIE**
+
+![](figuras/mapa_tasa.png){.movil fig-alt="Mapa de América Latina y el Caribe con hexágonos coloreados según el porcentaje de jóvenes de 15 a 19 años sin una escuela pública de educación media a 30 minutos a pie. Los más oscuros, con 75% o más, están sobre todo en Guatemala, Honduras y Panamá; también en Surinam y en puntos del centro y sur de México. El nordeste de Brasil queda entre 50% y 75%. Chile, Argentina, Uruguay y la costa de Perú quedan más claros. Recuadro ampliado con Bahamas, Jamaica, República Dominicana y Barbados."}
+![](figuras/impresion/mapa_tasa.png){.impresion .mapa fig-alt="Mapa de América Latina y el Caribe con hexágonos coloreados según el porcentaje de jóvenes de 15 a 19 años sin una escuela pública de educación media a 30 minutos a pie. Los más oscuros, con 75% o más, están sobre todo en Guatemala, Honduras y Panamá; también en Surinam y en puntos del centro y sur de México. El nordeste de Brasil queda entre 50% y 75%. Chile, Argentina, Uruguay y la costa de Perú quedan más claros. Recuadro ampliado con Bahamas, Jamaica, República Dominicana y Barbados."}
+
+**Fuente:** Elaboración propia con base en CIMA (BID, 2026); límites de países de Natural Earth. \
+**Nota:** cada hexágono, de unos 140 km de ancho, reúne los municipios cuyo centro cae en él (en Bahamas, Barbados, Belice, Jamaica y Uruguay, las regiones). No se pintan los hexágonos con menos de 1.000 jóvenes. Quedan fuera 324<!--c:s0_mapa_fuera_mun--> municipios donde la mitad o más de las escuelas públicas de educación media no entró al cálculo por la calidad de sus coordenadas, entre ellos Tijuana, Ciudad Juárez y Ciudad de Guatemala. El recuadro muestra cada municipio o región.
+:::
+
+## Fuera de las zonas urbanas, tres de cada diez<!--c10:s3_secalta_nourbana--> jóvenes tienen una escuela de educación media a 30 minutos a pie
+
+- En la región, 82%<!--c:s3_secalta_urbana--> de los jóvenes de zonas urbanas tiene una escuela pública de educación media a 30 minutos a pie, contra 29%<!--c:s3_secalta_nourbana--> fuera de ellas. En primaria la brecha es menor: 95%<!--c:s3_primaria_urbana--> contra 64%<!--c:s3_primaria_nourbana-->.
+- Entre países, la brecha no está en el mismo lugar. En 10<!--c:s5_paises_urb80--> países, nueve de América del Sur y República Dominicana, 80% o más de los jóvenes urbanos llega a pie en 30 minutos; la falta de acceso se concentra fuera de las zonas urbanas, donde la cifra no pasa de 54%<!--c:s5_urb80_nourb_max-->.
+- En otros 6<!--c:s5_paises_medio--> (Bahamas, Belice, Costa Rica, El Salvador, Guyana y México), el acceso urbano también se queda corto, entre 59%<!--c:s5_medio_urb_min--> y 71%<!--c:s5_medio_urb_max-->, y fuera de las zonas urbanas no pasa de 32%<!--c:s5_medio_nourb_max-->.
+- En los 6<!--c:s5_paises_urb55--> restantes (Barbados, Guatemala\*, Honduras, Jamaica, Panamá y Surinam), menos de 55% de los jóvenes urbanos llega a pie en 30 minutos. En Guatemala\* y Honduras, 76%<!--c:s0_privada_gtm--> y 32%<!--c:s0_privada_hnd--> de la matrícula de educación media es privada (UIS, 2026), y el bajo acceso mide sobre todo la falta de oferta pública. En Jamaica, Surinam y Barbados la matrícula privada no pasa de 8%<!--c:s5_privada_max_jam_sur_brb-->: la escuela pública es casi toda la oferta.
+- Dentro de cada país, la riqueza también separa a los jóvenes de las zonas urbanas: 55%<!--c:s3_urb_q1--> de los del 20% más pobre del país llega a pie en 30 minutos a una escuela pública de educación media, contra 93%<!--c:s3_urb_q5--> de los del 20% más rico. Las zonas urbanas reúnen el 46%<!--c:s3_urb_sin--> de los jóvenes sin acceso.
+
+::: {.nota-texto}
+\* En Guatemala, ninguna de las 61<!--c:s5_gtm_capital_base--> escuelas públicas de educación media de la capital entró al cálculo por la calidad de sus coordenadas, así que su acceso urbano está subestimado. En Jamaica y Barbados, la ubicación de casi todas las escuelas figura como no verificada (99,8%<!--c:coord_jam_sin_verificar--> y 100%<!--c:coord_brb_sin_verificar-->). Al repetir el cálculo sin los municipios con muchas escuelas fuera de él, ningún país cambia de grupo. El 20% más pobre y el más rico se definen dentro de cada país con el índice de riqueza relativa de Meta (Chi et al., 2022), que describe la zona (unos 2,4 km), no el hogar; esas cifras cubren 16<!--c:s3_paises_rwi_celda--> países (faltan Bahamas, Barbados, Chile, México, Panamá y Uruguay).
+:::
+
+::: {.grafico}
+**PORCENTAJE DE JÓVENES DE 15 A 19 AÑOS A 30 MINUTOS O MENOS A PIE DE UNA ESCUELA PÚBLICA DE EDUCACIÓN MEDIA, POR GRUPO DE PAÍSES**
+
+![](figuras/s5_tipos.png){.movil fig-alt="Dispersión: eje horizontal, acceso en zona no urbana; eje vertical, acceso en zona urbana. Diez países arriba de 80% urbano; seis abajo de 55%."}
+![](figuras/impresion/s5_tipos.png){.impresion fig-alt="Dispersión: eje horizontal, acceso en zona no urbana; eje vertical, acceso en zona urbana. Diez países arriba de 80% urbano; seis abajo de 55%."}
+
+**Fuente:** Elaboración propia con base en CIMA (BID, 2026). \
+**Nota:** grupos según el acceso en zona urbana: franja azul, 80% o más; franja gris, menos de 55%. Zona urbana: asentamiento contiguo de al menos 300 habitantes por km² y 5.000 habitantes; zona no urbana: el resto (semiurbana y dispersa). El eje vertical empieza en 30%.
+:::
+
+## En vehículo, 97%<!--c:s2_secalta_motor30--> de los jóvenes podría llegar en 30 minutos a una escuela de educación media, si tiene cómo viajar
+
+- Con vehículo, las brechas se achican en todas las escalas. Entre países, el acceso va de 25%<!--c:s1_sec_min--> a 87%<!--c:s1_sec_max--> a pie y de 82%<!--c:s2_paises_motor_min--> a 100%<!--c:s2_paises_motor_max--> en vehículo. Dentro de cada país, los municipios donde menos de la mitad de los jóvenes llega en 30 minutos pasan de 5.118<!--c:s2_mun_bajo50_pie--> a 302<!--c:s2_mun_bajo50_motor-->. Entre las zonas urbanas y las dispersas (población rural repartida fuera de los asentamientos), la diferencia baja de 63<!--c:s2_brecha_zona_pie--> a 15<!--c:s2_brecha_zona_motor--> puntos.
+- Este acceso es potencial, suponiendo que todos usaran vehículos. Sin embargo, en Colombia, por ejemplo, 56%<!--c:s2_ecv_pie--> de los jóvenes que estudian educación media va a pie y 38%<!--c:s2_ecv_motor--> en vehículo; fuera de las cabeceras municipales, esta proporción es 44%<!--c:s2_ecv_resto_pie--> y 48%<!--c:s2_ecv_resto_motor-->, respectivamente (DANE, 2026).
+
+::: {.grafico}
+**PORCENTAJE DE JÓVENES DE 15 A 19 AÑOS A 30 MINUTOS O MENOS DE UNA ESCUELA PÚBLICA DE EDUCACIÓN MEDIA, A PIE Y EN VEHÍCULO MOTORIZADO**
+
+![](figuras/s2_transporte.png){.movil fig-alt="Puntos pareados por país: a pie (azul, valor rotulado) y en vehículo (gris). En la región, 70% a pie y 97% en vehículo. En todos los países el punto en vehículo está a la derecha."}
+![](figuras/impresion/s2_transporte.png){.impresion fig-alt="Puntos pareados por país: a pie (azul, valor rotulado) y en vehículo (gris). En la región, 70% a pie y 97% en vehículo. En todos los países el punto en vehículo está a la derecha."}
+
+**Fuente:** Elaboración propia con base en CIMA (BID, 2026); matrícula por sector de la UIS. \
+**Nota:** en vehículo motorizado, sin considerar el tráfico. Región: promedio de los 22 países ponderado por población. \* Guatemala: 76%<!--c:s0_privada_gtm--> de la matrícula de educación media es privada y debido a la calidad de las coordenadas ninguna escuela pública de educación media de la capital entró al cálculo.
+:::
+
+## Cerrar la brecha en educación media pide respuestas distintas según dónde viven los jóvenes y cómo viajan
+
+- Fuera de las zonas urbanas, el vehículo cierra buena parte de la brecha, pero es un acceso potencial: supone un camino transitable y un vehículo o una ruta escolar. En los 302<!--c:s2_mun_bajo50_motor--> municipios donde ni en vehículo llega la mitad de los jóvenes, la escuela o una modalidad a distancia tiene que estar más cerca.
+- Las zonas urbanas reúnen el 46%<!--c:s3_urb_sin--> de los jóvenes sin acceso, y dentro de ellas el acceso cae entre los más pobres. Ahí la densidad permite ampliar la oferta pública o facilitar el traslado.
+- En Jamaica, Surinam y Barbados, donde la escuela pública es casi toda la oferta, el bajo acceso urbano apunta a ampliar la red pública. En Guatemala y Honduras, primero hay que saber cuánto cubre la oferta privada.
+
+## Cómo se midió
+
+El indicador es el porcentaje de la población en edad escolar que vive a 30 minutos o menos de la escuela pública más cercana del nivel correspondiente, a pie o en vehículo. El tiempo se calcula desde celdas de 1 km sobre la red de calles y caminos de OpenStreetMap, con población de WorldPop 2023; en vehículo, sin considerar el tráfico. Las bases de escuelas son de 2020 a 2024, según el país. Es acceso potencial: no dice si la escuela tiene cupo ni si el estudiante asiste. La red de calles es menos completa en las zonas rurales, y el cálculo no incluye trayectos por río. Los grupos de edad son de cinco años: el de 15 a 19 incluye jóvenes de 18 y 19, que en la mayoría de los países ya pasaron la edad de la educación media. En 324<!--c:s0_mapa_fuera_mun--> municipios la mitad o más de las escuelas públicas de educación media no entró al cálculo por la calidad de sus coordenadas.
+
+Las cifras salen de los indicadores de accesibilidad geográfica de CIMA, publicados por país y por división administrativa en el portal de datos abiertos del BID (BID, 2026). La construcción paso a paso de los indicadores (preparación de las bases de escuelas, cálculo y validación), la revisión de calidad de las coordenadas de las escuelas y las limitaciones técnicas del cálculo pueden consultarse en el tablero de accesibilidad escolar: <https://accessibility-dashboard-dun.vercel.app/>.
+
+## Referencias
+
+- BID (2026). *Centro de Información para la Mejora de los Aprendizajes (CIMA): indicadores educativos para América Latina y el Caribe*. Datos de accesibilidad geográfica, actualizados el 3 de septiembre de 2026. Banco Interamericano de Desarrollo. Licencia CC BY 4.0. <https://data.iadb.org/dataset/cima-indicators>
+- Chi, G., Fang, H., Chatterjee, S. y Blumenstock, J. E. (2022). Microestimates of wealth for all low- and middle-income countries. *PNAS*, 119(3), e2113658119. Índice de riqueza relativa publicado por Meta. <https://doi.org/10.1073/pnas.2113658119>
+- DANE (2026). *Encuesta Nacional de Calidad de Vida (ECV) 2025*. Departamento Administrativo Nacional de Estadística, Colombia. <https://microdatos.dane.gov.co/index.php/catalog/905>
+- Natural Earth. *Límites de países, escala 1:50 millones*. Datos de dominio público. <https://www.naturalearthdata.com/>
+- OpenStreetMap. *Red de calles y caminos*. Datos abiertos con licencia ODbL. <https://www.openstreetmap.org/copyright>
+- UIS (2026). *Base de datos de educación*: matrícula en educación media y porcentaje en instituciones privadas. Instituto de Estadística de la UNESCO. Consultada el 6 de noviembre de 2026. <https://data.uis.unesco.org/>
+- UNICEF (2015). *The Investment Case for Education and Equity*. Fondo de las Naciones Unidas para la Infancia. <https://www.unicef.cn/en/media/7081/file/The%20Investment%20Case%20for%20Education%20and%20Equity.pdf>
+- WorldPop. *Población por edad y sexo, 2023 (versión R2025A)*. Licencia CC BY 4.0. <https://hub.worldpop.org/>
+
+::: {.creditos-final}
+**Cómo citar:** [Autores] (2026). *Nota CIMA #[número]: ¿Qué tan lejos queda la escuela? Acceso a pie y en vehículo a la escuela pública en 22 países de América Latina y el Caribe*. Banco Interamericano de Desarrollo.
+
+Web: <https://cima.iadb.org> | Contacto: education@iadb.org | Fecha de publicación: [mes] 2026
+
+Copyright © 2026 Banco Interamericano de Desarrollo (BID). Esta obra se encuentra sujeta a una licencia Creative Commons CC BY 3.0 IGO (<https://creativecommons.org/licenses/by/3.0/igo/legalcode>). Se deberá cumplir los términos y condiciones señalados en el enlace URL y otorgar el respectivo reconocimiento al BID. En alcance a la sección 8 de la licencia indicada, cualquier mediación relacionada con disputas que surjan bajo esta licencia será llevada a cabo de conformidad con el Reglamento de Mediación de la OMPI. Cualquier disputa relacionada con el uso de las obras del BID que no pueda resolverse amistosamente se someterá a arbitraje de conformidad con las reglas de la Comisión de las Naciones Unidas para el Derecho Mercantil (CNUDMI). El uso del nombre del BID para cualquier fin distinto al reconocimiento respectivo y el uso del logotipo del BID, no están autorizados por esta licencia y requieren de un acuerdo de licencia adicional.
+
+Note que el enlace URL incluye términos y condiciones que forman parte integral de esta licencia. Las opiniones expresadas en esta obra son exclusivamente de los autores y no necesariamente reflejan el punto de vista del BID, de su Directorio Ejecutivo ni de los países que representa.
+:::

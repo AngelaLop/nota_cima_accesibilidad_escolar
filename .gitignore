@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.quarto/
+*_files/
+**/*.quarto_ipynb
+
+# Salidas: se generan con los scripts y quarto render
+figuras/
+nota.html
+nota.docx

@@ -1,0 +1,64 @@
+/* Formato de las notas CIMA (29 y 38): entrada justificada sin adornos, titular del hallazgo en banda oscura,
+   viñetas justificadas, título del gráfico centrado en una banda azul, fuente y nota centradas debajo. */
+body { color: #0b0b0b; background: #ffffff; }
+h2 { background: #1f3b5c; color: #ffffff; padding: 0.6em 0.8em; border-radius: 0 0.8em 0.8em 0; font-size: 1.15rem; line-height: 1.35; }
+.entrada { font-size: 1.05rem; line-height: 1.55; margin: 1.2em 0; }
+/* Justificado como en las notas CIMA solo donde la columna es ancha; en el teléfono abre huecos. */
+@media (min-width: 700px) { .entrada, main li { text-align: justify; -webkit-hyphens: auto; hyphens: auto; } }
+.grafico { margin: 1.4em 0 2em; }
+.grafico > p:first-child { background: #2a78d6; color: #ffffff; text-align: center; font-size: 0.85rem;
+  letter-spacing: 0.02em; line-height: 1.4; padding: 0.55em 0.9em; border-radius: 0.8em; }
+.grafico img { width: 100%; max-width: 640px; height: auto; display: block; margin: 0 auto; }
+.grafico p { font-size: 0.82rem; color: #52514e; text-align: center; }
+.grafico p strong { color: #2a78d6; }
+.grafico > p:first-child strong { color: #ffffff; }
+.nota-texto p { font-size: 0.82rem; color: #52514e; margin-top: -0.4em; }
+.recuadro { background: #f3f6fa; border-radius: 0.6em; padding: 0.2em 1em 0.6em; }
+table { font-size: 0.8rem; }
+/* La tabla de fuentes no debe ensanchar la página en el teléfono. */
+table { display: block; max-width: 100%; overflow-x: auto; }
+td { overflow-wrap: anywhere; }
+
+/* Dos versiones de cada gráfico: la del teléfono (letra de 11 pt dibujada a 4,5 in) y la de PDF y pantalla
+   ancha, con las proporciones de las notas CIMA 33, 37 y 38 (resultados/medidas_pdf.md). */
+.grafico img.impresion { display: none; }
+@media (min-width: 700px) {
+  .grafico img.movil { display: none; }
+  .grafico img.impresion { display: block; }
+}
+/* En pantalla ancha, 745 px: la letra de 8 pt del gráfico se ve a 12 px (a 662 px se veía a 10,7). */
+@media screen and (min-width: 700px) { .grafico img.impresion { max-width: 745px; } }
+/* El mapa, un poco más chico en pantalla ancha y en PDF. En el teléfono no cambia. */
+@media screen and (min-width: 700px) { .grafico img.impresion.mapa { max-width: 700px; } }
+/* En el teléfono, Fuente y Nota alineadas a la izquierda: centradas, los bordes irregulares cuestan de leer. */
+@media (max-width: 699px) { .grafico p:not(:first-child) { text-align: left; } }
+
+/* Créditos: marca, número de nota, fecha y autores en la portada; cómo citar, contacto y licencia al final. */
+.creditos p { font-size: 0.85rem; color: #1f3b5c; font-weight: 600; margin: 0.2em 0 0; }
+.creditos-final { border-top: 1px solid #e4e2dc; margin-top: 2em; padding-top: 0.6em; }
+.creditos-final p { font-size: 0.72rem; color: #52514e; line-height: 1.4; }
+
+/* PDF (Imprimir > Guardar como PDF en Chrome, carta). Cuerpos de letra dentro del rango de las notas CIMA:
+   texto 10 a 11 pt, titular 12 a 15, título del gráfico 11,6 a 12, Fuente y Nota 8. El gráfico de impresión
+   se muestra a su ancho de diseño (6,9 in) para que sus rótulos midan los 8 pt con que se dibujaron. */
+@media print {
+  .grafico img.movil { display: none; }
+  .grafico img.impresion { display: block; width: 6.9in; max-width: 100%; }
+  .grafico img.impresion.mapa { width: 6.5in; }
+  .entrada, main li, main p { font-size: 11pt; line-height: 1.45; }
+  h2 { font-size: 13pt; break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+  h2 + * { break-before: avoid; }
+  .grafico { break-inside: avoid; page-break-inside: avoid; margin: 1em 0 1.4em; }
+  .grafico > p:first-child { font-size: 11.6pt; }
+  .grafico p { font-size: 8pt; line-height: 1.35; }
+  .nota-texto p { font-size: 8pt; line-height: 1.35; }
+  .creditos p { font-size: 9pt; }
+  /* Cómo se midió y Referencias a 10 pt, el piso de texto de las notas CIMA (resultados/medidas_ejemplos.csv). */
+  #cómo-se-midió p, #referencias li { font-size: 10pt; line-height: 1.3; }
+  #referencias li { text-align: left; margin-bottom: 0.1em; }
+  .creditos-final p { font-size: 7pt; line-height: 1.3; }
+  .creditos-final { break-inside: avoid; margin-bottom: 0; }
+  /* Sin margen al final: el margen del último bloque abría una página en blanco. */
+  .creditos-final p:last-child, main.content, #quarto-content, body { margin-bottom: 0 !important; padding-bottom: 0 !important; }
+  h2, .grafico > p:first-child, .recuadro { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

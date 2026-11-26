@@ -1,0 +1,23 @@
+iso,status,pct_plataforma,ruteadas,universo,universo_fuente,pct_universo
+ARG,PASS,90.7,,36383.0,total_universe_est,90.7
+BHS,PASS,75.0,,160.0,total_universe_est,75.0
+BLZ,WARN,64.7,247.0,382.0,total_universe_est,64.7
+BOL,PASS,99.3,,15480.0,total_universe_est,99.3
+BRA,WARN,63.2,123414.0,129976.0,n_schools_in_file (marco sumado por etapas),95.0
+BRB,PASS,72.9,,129.0,total_universe_est,72.9
+CHL,PASS,74.7,,11123.0,total_universe_est,74.7
+COL,PASS,85.7,,53215.0,total_universe_est,85.7
+CRI,PASS,82.1,,4870.0,total_universe_est,82.1
+DOM,PASS,97.0,,9125.0,total_universe_est,97.0
+ECU,PASS,91.3,,16016.0,total_universe_est,91.3
+GTM,WARN,57.8,19046.0,32943.0,total_universe_est,57.8
+GUY,PASS,76.5,,591.0,total_universe_est,76.5
+HND,WARN,58.1,10126.0,11660.0,"SIPLIE, centros con básica o media (scripts/cobertura_honduras.py)",86.8
+JAM,PASS,99.6,,916.0,total_universe_est,99.6
+MEX,PASS,86.2,,159866.0,total_universe_est,86.2
+PAN,PASS,85.6,,3615.0,total_universe_est,85.6
+PER,PASS,94.0,,54038.0,total_universe_est,94.0
+PRY,PASS,74.9,,8847.0,total_universe_est,74.9
+SLV,PASS,80.9,,5885.0,total_universe_est,80.9
+SUR,PASS,72.9,,597.0,total_universe_est,72.9
+URY,PASS,72.0,,3137.0,total_universe_est,72.0
